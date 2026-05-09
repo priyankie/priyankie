@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi 👋, I'm Priyanki
 
-<!--
-**priyankie/priyankie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Final Year Student  
+💻 Beginner Full Stack Developer  
+🌱 Currently learning Django, Laravel & GitHub  
+🚗 Creator of Car Castle - Car Rental Web Application  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+
+- Python
+- Django
+- HTML
+- CSS
+- Bootstrap
+- JavaScript
+- Git & GitHub
+
+---
+
+## 📌 Projects
+
+### 🚗 Car Castle
+A car rental management system built using Django.
+
+Features:
+- Car booking
+- Customer login/signup
+- Admin dashboard
+- Payment management
+- Feedback system
+
+Repository:
+https://github.com/priyankie/car-castle
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/priyankie
+
+---
+
+⭐ Thank you for visiting my profile!
