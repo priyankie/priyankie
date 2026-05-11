@@ -39,6 +39,7 @@ https://github.com/priyankie/car-castle
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/priyankie
+- linkedin: https://www.linkedin.com/in/priyanki-yadav-1b7124359/?trk=opento_sprofile_pfeditor
 
 ---
 
