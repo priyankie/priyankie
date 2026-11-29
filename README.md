@@ -1,9 +1,8 @@
 # Hi 👋, I'm Priyanki
 
-🎓 BCA Final Year Student  
+🎓 MCA FIRST Year Student  
 💻 Beginner Full Stack Developer  
-🌱 Currently learning Django, Laravel & GitHub  
-🚗 Creator of Car Castle - Car Rental Web Application  
+🌱 Currently learning AI , Machine Learning 
 
 ---
 
@@ -15,7 +14,9 @@
 - CSS
 - Bootstrap
 - JavaScript
+- MYSQL
 - Git & GitHub
+- AI / ML
 
 ---
 
